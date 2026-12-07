@@ -10,6 +10,8 @@ Le GIF et l’affiche fixe présentent 27 icônes. Celle de l’éditeur Zed pro
 
 - [Icône Zed dans le dépôt Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/zedindustries.svg)
 
+- [Icône Zed dans le dépôt Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/zedindustries.svg)
+
 ## Illustration et animation
 
 L’illustration d’Atlas et de la nébuleuse a été générée avec ImageGen pour ce profil. Les planètes, les orbites, les particules et le lettrage « ATHLAES » ont été dessinés par programmation pour la composition finale. [GIF animé](assets/atlas-orbits.gif) · [Affiche fixe](assets/atlas-poster.png)
