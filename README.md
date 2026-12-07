@@ -1,28 +1,4 @@
-## Hi there 👋
-
-👾 French Full-Stack Engineer
-
-📬 Feel free to reach out for collaboration or just to connect!
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,windows,linux"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis"/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,unity,blender"/><br/>
-  <img src="https://skillicons.dev/icons?i=rust,nodejs,java,py,dotnet"/><br/>
-  <img src="https://skillicons.dev/icons?i=actix,vite,angular,react,fastapi,express,electron,spring"/><br/>
-</p>
-
-<!--
-**Athlaes/Athlaes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/atlas-poster.png">
+  <img src="./assets/atlas-orbits.gif" width="100%" alt="Athlaes — French Full-Stack Engineer. Atlas bears a celestial globe as three neon planets orbit him. The technology index is transcribed below.">
+</picture>
